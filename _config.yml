@@ -22,10 +22,10 @@ author:
   googlescholar    : "https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate"
   inspire-hep      :
   impactstory      :
-  orcid            : "https://orcid.org/yourorcidurl"
+  orcid            :
   semantic         :
   ssrn             :
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           :
   researchgate     :
   scopus           :
   zotero           :
@@ -36,7 +36,7 @@ author:
   kaggle           :
   stackoverflow    :
   artstation       :
-  bluesky          : "bsky.app"
+  bluesky          :
   facebook         :
   flickr           :
   foursquare       :
